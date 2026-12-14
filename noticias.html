@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="es">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="description" content="Noticias de Real - Cosmetic, catálogo digital de belleza, cosmética y cuidado personal.">
+        <title>Noticias | Real - Cosmetic</title>
+        <link rel="icon" href="img/favicon.png" type="image/png">
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Montserrat:wght@500;600;700;800&amp;display=swap" rel="stylesheet">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css" rel="stylesheet">
+        <link href="estilos.css" rel="stylesheet">
+        <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    </head>
+
+    <body class="min-vh-100 d-flex flex-column">
+        <a class="visually-hidden-focusable skip-link" href="#contenido">Saltar al contenido</a>
+
+        <header class="site-header">
+            <nav class="navbar navbar-expand-lg py-3" aria-label="Navegación principal">
+                <div class="container">
+                    <a class="navbar-brand brand d-flex align-items-center gap-2" href="index.html">
+                        <span class="brand-mark" aria-hidden="true">R</span>
+                        <span>
+                            Real <span class="brand-dash">-</span> Cosmetic
+                        </span>
+                    </a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Mostrar u ocultar el menú">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="menuPrincipal">
+                        <ul class="navbar-nav ms-auto gap-lg-3 align-items-lg-center">
+                            <li class="nav-item">
+                                <a class="nav-link" href="index.html">Inicio</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="nosotros.html">Nosotros</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="tienda.html">Catálogo</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="contacto.html">Contacto</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="blog.html">Blog</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link active" href="noticias.html" aria-current="page">Noticias</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        </header>
+
+        <main id="contenido" tabindex="-1">
+            <div class="page-intro">
+                <div class="container">
+                    <h1>Noticias de belleza</h1>
+                    <p class="lead mb-0">Consulta las guías de Real - Cosmetic y encuentra recomendaciones para elegir y usar tus productos de cuidado personal.</p>
+                </div>
+            </div>
+
+            <div class="container section-space">
+                <div class="row g-4">
+                    <section class="col-lg-7" aria-labelledby="avisosTitulo">
+                        <div class="content-panel">
+                            <h2 id="avisosTitulo" class="h3 mb-3">Novedades y recomendaciones</h2>
+                            <ul class="nav nav-pills catalog-tabs mb-4 gap-2" role="tablist" aria-label="Filtrar avisos">
+                                <li class="nav-item" role="presentation">
+                                    <button type="button" class="nav-link active" id="tab-todas" data-bs-toggle="tab" data-bs-target="#panel-todas" role="tab" aria-controls="panel-todas" aria-selected="true">Todas</button>
+                                </li>
+                                <li class="nav-item" role="presentation">
+                                    <button type="button" class="nav-link" id="tab-exito" data-bs-toggle="tab" data-bs-target="#panel-exito" role="tab" aria-controls="panel-exito" aria-selected="false">Éxito</button>
+                                </li>
+                                <li class="nav-item" role="presentation">
+                                    <button type="button" class="nav-link" id="tab-critico" data-bs-toggle="tab" data-bs-target="#panel-critico" role="tab" aria-controls="panel-critico" aria-selected="false">Crítico</button>
+                                </li>
+                                <li class="nav-item" role="presentation">
+                                    <button type="button" class="nav-link" id="tab-aviso" data-bs-toggle="tab" data-bs-target="#panel-aviso" role="tab" aria-controls="panel-aviso" aria-selected="false">Aviso</button>
+                                </li>
+                            </ul>
+                            <div class="tab-content">
+                                <div class="tab-pane fade show active" id="panel-todas" role="tabpanel" aria-labelledby="tab-todas" tabindex="0">
+                                    <div class="alert alert-success">
+                                        <h3 class="h6 mb-1">
+                                            <i class="bi bi-check-circle" aria-hidden="true"></i> Guía del blog: rutina capilar en tres pasos
+                                        </h3>
+                                        <p class="mb-0">
+                                            Aprende a distinguir la limpieza, el tratamiento y el acabado para saber qué lugar ocupa cada producto en tu rutina. <a class="alert-link" href="blog.html#rutina-capilar">Leer la guía capilar</a>
+                                        </p>
+                                    </div>
+                                    <div class="alert alert-danger">
+                                        <h3 class="h6 mb-1">
+                                            <i class="bi bi-exclamation-octagon" aria-hidden="true"></i> Antes de teñirte, revisa el envase
+                                        </h3>
+                                        <p class="mb-0">
+                                            Lee las instrucciones y precauciones del producto antes de usarlo. Al comparar tonos, ten en cuenta tu color de base y si tu cabello ya está teñido. <a class="alert-link" href="blog.html#preparar-color">Ver la guía de coloración</a>
+                                        </p>
+                                    </div>
+                                    <div class="alert alert-warning">
+                                        <h3 class="h6 mb-1">
+                                            <i class="bi bi-info-circle" aria-hidden="true"></i> Cosmética: compara el formato y el modo de uso
+                                        </h3>
+                                        <p class="mb-0">
+                                            Un sérum con gotero y una crema en tarro se aplican de forma diferente. Revisa la presentación y las indicaciones del envase antes de elegir. <a class="alert-link" href="blog.html#rutina-facial">Ver cómo leer una ficha de cosmética</a>
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="tab-pane fade" id="panel-exito" role="tabpanel" aria-labelledby="tab-exito" tabindex="0">
+                                    <div class="alert alert-success">
+                                        <h3 class="h6 mb-1">
+                                            <i class="bi bi-check-circle" aria-hidden="true"></i> Guía del blog: rutina capilar en tres pasos
+                                        </h3>
+                                        <p class="mb-0">
+                                            Aprende a distinguir la limpieza, el tratamiento y el acabado para saber qué lugar ocupa cada producto en tu rutina. <a class="alert-link" href="blog.html#rutina-capilar">Leer la guía capilar</a>
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="tab-pane fade" id="panel-critico" role="tabpanel" aria-labelledby="tab-critico" tabindex="0">
+                                    <div class="alert alert-danger">
+                                        <h3 class="h6 mb-1">
+                                            <i class="bi bi-exclamation-octagon" aria-hidden="true"></i> Antes de teñirte, revisa el envase
+                                        </h3>
+                                        <p class="mb-0">
+                                            Lee las instrucciones y precauciones del producto antes de usarlo. Al comparar tonos, ten en cuenta tu color de base y si tu cabello ya está teñido. <a class="alert-link" href="blog.html#preparar-color">Ver la guía de coloración</a>
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="tab-pane fade" id="panel-aviso" role="tabpanel" aria-labelledby="tab-aviso" tabindex="0">
+                                    <div class="alert alert-warning">
+                                        <h3 class="h6 mb-1">
+                                            <i class="bi bi-info-circle" aria-hidden="true"></i> Cosmética: compara el formato y el modo de uso
+                                        </h3>
+                                        <p class="mb-0">
+                                            Un sérum con gotero y una crema en tarro se aplican de forma diferente. Revisa la presentación y las indicaciones del envase antes de elegir. <a class="alert-link" href="blog.html#rutina-facial">Ver cómo leer una ficha de cosmética</a>
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                    <section class="col-lg-5" aria-labelledby="faqTitulo">
+                        <div class="content-panel">
+                            <h2 class="h3 mb-3" id="faqTitulo">
+                                <i class="bi bi-chat-dots" aria-hidden="true"></i> Preguntas frecuentes
+                            </h2>
+                            <div class="accordion" id="faq">
+                                <div class="accordion-item">
+                                    <h3 class="accordion-header">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-1" aria-expanded="false" aria-controls="faq-1">¿Dónde veo las características de un producto?</button>
+                                    </h3>
+                                    <div id="faq-1" class="accordion-collapse collapse" data-bs-parent="#faq">
+                                        <div class="accordion-body">
+                                            En el <a href="tienda.html">Catálogo</a>, elige <strong>Cuidado capilar</strong> o <strong>Estilo y belleza</strong>. Abre <strong>Ver ficha</strong> para consultar la descripción y la presentación.
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="accordion-item">
+                                    <h3 class="accordion-header">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-2" aria-expanded="false" aria-controls="faq-2">¿Dónde encuentro brochas y accesorios?</button>
+                                    </h3>
+                                    <div id="faq-2" class="accordion-collapse collapse" data-bs-parent="#faq">
+                                        <div class="accordion-body">
+                                            En el <a href="tienda.html">Catálogo</a>, busca la brocha en Coloración, dentro de Cuidado capilar, y el cepillo de madera en Accesorios, dentro de Estilo y belleza.
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="accordion-item">
+                                    <h3 class="accordion-header">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-3" aria-expanded="false" aria-controls="faq-3">¿Cómo preparo una consulta sobre un producto?</button>
+                                    </h3>
+                                    <div id="faq-3" class="accordion-collapse collapse" data-bs-parent="#faq">
+                                        <div class="accordion-body">
+                                            Anota la categoría, el nombre del producto y qué quieres saber. En <a href="contacto.html">Contacto</a> puedes revisar cómo quedaría tu consulta.
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+            </div>
+        </main>
+
+        <footer class="site-footer mt-auto">
+            <div class="container py-4 d-flex flex-wrap align-items-center justify-content-between gap-3">
+                <a class="brand footer-brand d-inline-flex align-items-center gap-2" href="index.html">
+                    <span class="brand-mark" aria-hidden="true">R</span> Real - Cosmetic
+                </a>
+                <p class="mb-0">Belleza, cuidado y confianza.</p>
+                <a href="contacto.html">Orientación y contacto</a>
+            </div>
+        </footer>
+    </body>
+</html>

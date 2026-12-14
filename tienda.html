@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="es">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="description" content="Catálogo de Real - Cosmetic, catálogo digital de belleza, cosmética y cuidado personal.">
+        <title>Catálogo | Real - Cosmetic</title>
+        <link rel="icon" href="img/favicon.png" type="image/png">
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Montserrat:wght@500;600;700;800&amp;display=swap" rel="stylesheet">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css" rel="stylesheet">
+        <link href="estilos.css" rel="stylesheet">
+        <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+        <script defer src="scripts.js"></script>
+    </head>
+
+    <body class="min-vh-100 d-flex flex-column">
+        <a class="visually-hidden-focusable skip-link" href="#contenido">Saltar al contenido</a>
+
+        <header class="site-header">
+            <nav class="navbar navbar-expand-lg py-3" aria-label="Navegación principal">
+                <div class="container">
+                    <a class="navbar-brand brand d-flex align-items-center gap-2" href="index.html">
+                        <span class="brand-mark" aria-hidden="true">R</span>
+                        <span>
+                            Real <span class="brand-dash">-</span> Cosmetic
+                        </span>
+                    </a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Mostrar u ocultar el menú">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="menuPrincipal">
+                        <ul class="navbar-nav ms-auto gap-lg-3 align-items-lg-center">
+                            <li class="nav-item">
+                                <a class="nav-link" href="index.html">Inicio</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="nosotros.html">Nosotros</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link active" href="tienda.html" aria-current="page">Catálogo</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="contacto.html">Contacto</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="blog.html">Blog</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="noticias.html">Noticias</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        </header>
+
+        <main id="contenido" tabindex="-1">
+            <div class="page-intro">
+                <div class="container">
+                    <h1>Catálogo</h1>
+                    <p class="lead mb-0">Explora seis categorías y abre las fichas para conocer las características y presentaciones de los productos.</p>
+                </div>
+            </div>
+
+            <div class="container section-space">
+                <div class="d-flex flex-wrap align-items-center justify-content-between gap-3 mb-4">
+                    <ul class="nav nav-pills catalog-tabs gap-2" role="tablist" aria-label="Familias de productos">
+                        <li class="nav-item" role="presentation">
+                            <button type="button" class="nav-link active" id="tab-capilar" data-bs-toggle="tab" data-bs-target="#panel-capilar" role="tab" aria-controls="panel-capilar" aria-selected="true">Cuidado capilar</button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button type="button" class="nav-link" id="tab-belleza" data-bs-toggle="tab" data-bs-target="#panel-belleza" role="tab" aria-controls="panel-belleza" aria-selected="false">Estilo y belleza</button>
+                        </li>
+                    </ul>
+                    <a tabindex="0" role="button" class="btn btn-outline-brand" data-bs-toggle="popover" data-bs-trigger="focus" data-bs-title="Cómo explorar el catálogo" data-bs-content="Elige Cuidado capilar o Estilo y belleza. Pulsa Ver ficha para consultar la descripción y la presentación de cada producto.">
+                        <i class="bi bi-info-circle" aria-hidden="true"></i> Guía del catálogo
+                    </a>
+                </div>
+                <div class="tab-content">
+                    <div class="tab-pane fade show active" id="panel-capilar" role="tabpanel" aria-labelledby="tab-capilar" tabindex="0">
+                        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+                            <div class="col">
+                                <article class="card image-card h-100" id="higiene">
+                                    <img src="img/higiene.webp" alt="Botella clara de champú con dosificador" width="600" height="600" class="img-fluid card-img-top">
+                                    <div class="card-body d-flex flex-column p-4">
+                                        <p class="category mb-2">Higiene capilar</p>
+                                        <h2 class="h5">Champú de uso diario</h2>
+                                        <p>Champú para el paso de limpieza de la rutina capilar.</p>
+                                        <div class="mt-auto d-flex gap-2 align-items-center">
+                                            <button type="button" class="btn btn-brand" data-bs-toggle="modal" data-bs-target="#ficha-higiene" aria-label="Ver ficha de champú de uso diario">Ver ficha</button>
+                                            <button type="button" class="btn btn-outline-brand icon-button" data-bs-toggle="tooltip" data-bs-title="Características y presentación" aria-label="Características y presentación">
+                                                <i class="bi bi-info-circle" aria-hidden="true"></i>
+                                            </button>
+                                        </div>
+                                    </div>
+                                </article>
+                            </div>
+                            <div class="col">
+                                <article class="card image-card h-100" id="tratamiento">
+                                    <img src="img/tratamiento.webp" alt="Tarro verde de mascarilla capilar" width="600" height="600" class="img-fluid card-img-top">
+                                    <div class="card-body d-flex flex-column p-4">
+                                        <p class="category mb-2">Tratamiento capilar</p>
+                                        <h2 class="h5">Mascarilla capilar</h2>
+                                        <p>Tratamiento complementario para medios y puntas.</p>
+                                        <div class="mt-auto d-flex gap-2 align-items-center">
+                                            <button type="button" class="btn btn-brand" data-bs-toggle="modal" data-bs-target="#ficha-tratamiento" aria-label="Ver ficha de mascarilla capilar">Ver ficha</button>
+                                            <button type="button" class="btn btn-outline-brand icon-button" data-bs-toggle="tooltip" data-bs-title="Características y presentación" aria-label="Características y presentación">
+                                                <i class="bi bi-info-circle" aria-hidden="true"></i>
+                                            </button>
+                                        </div>
+                                    </div>
+                                </article>
+                            </div>
+                            <div class="col">
+                                <article class="card image-card h-100" id="coloracion">
+                                    <img src="img/coloracion.webp" alt="Tubo de color, brocha y muestras castañas" width="600" height="600" class="img-fluid card-img-top">
+                                    <div class="card-body d-flex flex-column p-4">
+                                        <p class="category mb-2">Coloración</p>
+                                        <h2 class="h5">Kit de coloración castaña</h2>
+                                        <p>Coloración castaña en tubo con brocha de aplicación.</p>
+                                        <div class="mt-auto d-flex gap-2 align-items-center">
+                                            <button type="button" class="btn btn-brand" data-bs-toggle="modal" data-bs-target="#ficha-coloracion" aria-label="Ver ficha de kit de coloración castaña">Ver ficha</button>
+                                            <button type="button" class="btn btn-outline-brand icon-button" data-bs-toggle="tooltip" data-bs-title="Características y presentación" aria-label="Características y presentación">
+                                                <i class="bi bi-info-circle" aria-hidden="true"></i>
+                                            </button>
+                                        </div>
+                                    </div>
+                                </article>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tab-pane fade" id="panel-belleza" role="tabpanel" aria-labelledby="tab-belleza" tabindex="0">
+                        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+                            <div class="col">
+                                <article class="card image-card h-100" id="estilismo">
+                                    <img src="img/estilismo.webp" alt="Atomizador ámbar y peine" width="600" height="600" class="img-fluid card-img-top">
+                                    <div class="card-body d-flex flex-column p-4">
+                                        <p class="category mb-2">Estilismo</p>
+                                        <h2 class="h5">Spray de peinado</h2>
+                                        <p>Spray para el acabado del peinado.</p>
+                                        <div class="mt-auto d-flex gap-2 align-items-center">
+                                            <button type="button" class="btn btn-brand" data-bs-toggle="modal" data-bs-target="#ficha-estilismo" aria-label="Ver ficha de spray de peinado">Ver ficha</button>
+                                            <button type="button" class="btn btn-outline-brand icon-button" data-bs-toggle="tooltip" data-bs-title="Características y presentación" aria-label="Características y presentación">
+                                                <i class="bi bi-info-circle" aria-hidden="true"></i>
+                                            </button>
+                                        </div>
+                                    </div>
+                                </article>
+                            </div>
+                            <div class="col">
+                                <article class="card image-card h-100" id="cosmetica">
+                                    <img src="img/cosmetica.webp" alt="Frasco de sérum y tarro cosmético" width="600" height="600" class="img-fluid card-img-top">
+                                    <div class="card-body d-flex flex-column p-4">
+                                        <p class="category mb-2">Cosmética</p>
+                                        <h2 class="h5">Sérum facial</h2>
+                                        <p>Sérum facial en formato de gotas.</p>
+                                        <div class="mt-auto d-flex gap-2 align-items-center">
+                                            <button type="button" class="btn btn-brand" data-bs-toggle="modal" data-bs-target="#ficha-cosmetica" aria-label="Ver ficha de sérum facial">Ver ficha</button>
+                                            <button type="button" class="btn btn-outline-brand icon-button" data-bs-toggle="tooltip" data-bs-title="Características y presentación" aria-label="Características y presentación">
+                                                <i class="bi bi-info-circle" aria-hidden="true"></i>
+                                            </button>
+                                        </div>
+                                    </div>
+                                </article>
+                            </div>
+                            <div class="col">
+                                <article class="card image-card h-100" id="accesorios">
+                                    <img src="img/accesorios.webp" alt="Cepillo de madera y accesorios para el cabello" width="600" height="600" class="img-fluid card-img-top">
+                                    <div class="card-body d-flex flex-column p-4">
+                                        <p class="category mb-2">Accesorios</p>
+                                        <h2 class="h5">Cepillo de madera</h2>
+                                        <p>Cepillo de madera para el peinado cotidiano.</p>
+                                        <div class="mt-auto d-flex gap-2 align-items-center">
+                                            <button type="button" class="btn btn-brand" data-bs-toggle="modal" data-bs-target="#ficha-accesorios" aria-label="Ver ficha de cepillo de madera">Ver ficha</button>
+                                            <button type="button" class="btn btn-outline-brand icon-button" data-bs-toggle="tooltip" data-bs-title="Características y presentación" aria-label="Características y presentación">
+                                                <i class="bi bi-info-circle" aria-hidden="true"></i>
+                                            </button>
+                                        </div>
+                                    </div>
+                                </article>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="modal fade" id="ficha-higiene" tabindex="-1" aria-labelledby="ficha-higiene-titulo" aria-hidden="true">
+                <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h2 class="modal-title h5" id="ficha-higiene-titulo">Champú de uso diario</h2>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                        </div>
+                        <div class="modal-body">
+                            <img src="img/higiene.webp" class="img-fluid rounded ficha-img w-100 mb-3" width="600" height="600" alt="Botella clara de champú con dosificador">
+                            <p>Champú para el paso de limpieza de la rutina capilar.</p>
+                            <p class="mb-2">Presentación: botella con dosificador.</p>
+                            <p class="small text-body-secondary mb-0">Descripción general de la categoría.</p>
+                        </div>
+                        <div class="modal-footer">
+                            <a class="btn btn-brand" href="contacto.html">Pedir orientación</a>
+                            <button class="btn btn-outline-brand" type="button" data-bs-dismiss="modal">Cerrar</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="modal fade" id="ficha-tratamiento" tabindex="-1" aria-labelledby="ficha-tratamiento-titulo" aria-hidden="true">
+                <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h2 class="modal-title h5" id="ficha-tratamiento-titulo">Mascarilla capilar</h2>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                        </div>
+                        <div class="modal-body">
+                            <img src="img/tratamiento.webp" class="img-fluid rounded ficha-img w-100 mb-3" width="600" height="600" alt="Tarro verde de mascarilla capilar">
+                            <p>Tratamiento complementario para medios y puntas.</p>
+                            <p class="mb-2">Presentación: tarro de crema de enjuague.</p>
+                            <p class="small text-body-secondary mb-0">Descripción general de la categoría.</p>
+                        </div>
+                        <div class="modal-footer">
+                            <a class="btn btn-brand" href="contacto.html">Pedir orientación</a>
+                            <button class="btn btn-outline-brand" type="button" data-bs-dismiss="modal">Cerrar</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="modal fade" id="ficha-coloracion" tabindex="-1" aria-labelledby="ficha-coloracion-titulo" aria-hidden="true">
+                <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h2 class="modal-title h5" id="ficha-coloracion-titulo">Kit de coloración castaña</h2>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                        </div>
+                        <div class="modal-body">
+                            <img src="img/coloracion.webp" class="img-fluid rounded ficha-img w-100 mb-3" width="600" height="600" alt="Tubo de color, brocha y muestras castañas">
+                            <p>Coloración castaña en tubo con brocha de aplicación.</p>
+                            <p class="mb-2">Presentación: tubo de color y brocha. El resultado depende del color de base.</p>
+                            <p class="small text-body-secondary mb-0">Descripción general de la categoría.</p>
+                        </div>
+                        <div class="modal-footer">
+                            <a class="btn btn-brand" href="contacto.html">Pedir orientación</a>
+                            <button class="btn btn-outline-brand" type="button" data-bs-dismiss="modal">Cerrar</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="modal fade" id="ficha-estilismo" tabindex="-1" aria-labelledby="ficha-estilismo-titulo" aria-hidden="true">
+                <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h2 class="modal-title h5" id="ficha-estilismo-titulo">Spray de peinado</h2>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                        </div>
+                        <div class="modal-body">
+                            <img src="img/estilismo.webp" class="img-fluid rounded ficha-img w-100 mb-3" width="600" height="600" alt="Atomizador ámbar y peine">
+                            <p>Spray para el acabado del peinado.</p>
+                            <p class="mb-2">Presentación: atomizador de mano.</p>
+                            <p class="small text-body-secondary mb-0">Descripción general de la categoría.</p>
+                        </div>
+                        <div class="modal-footer">
+                            <a class="btn btn-brand" href="contacto.html">Pedir orientación</a>
+                            <button class="btn btn-outline-brand" type="button" data-bs-dismiss="modal">Cerrar</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="modal fade" id="ficha-cosmetica" tabindex="-1" aria-labelledby="ficha-cosmetica-titulo" aria-hidden="true">
+                <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h2 class="modal-title h5" id="ficha-cosmetica-titulo">Sérum facial</h2>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                        </div>
+                        <div class="modal-body">
+                            <img src="img/cosmetica.webp" class="img-fluid rounded ficha-img w-100 mb-3" width="600" height="600" alt="Frasco de sérum y tarro cosmético">
+                            <p>Sérum facial en formato de gotas.</p>
+                            <p class="mb-2">Presentación: frasco con gotero.</p>
+                            <p class="small text-body-secondary mb-0">Descripción general de la categoría.</p>
+                        </div>
+                        <div class="modal-footer">
+                            <a class="btn btn-brand" href="contacto.html">Pedir orientación</a>
+                            <button class="btn btn-outline-brand" type="button" data-bs-dismiss="modal">Cerrar</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="modal fade" id="ficha-accesorios" tabindex="-1" aria-labelledby="ficha-accesorios-titulo" aria-hidden="true">
+                <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h2 class="modal-title h5" id="ficha-accesorios-titulo">Cepillo de madera</h2>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                        </div>
+                        <div class="modal-body">
+                            <img src="img/accesorios.webp" class="img-fluid rounded ficha-img w-100 mb-3" width="600" height="600" alt="Cepillo de madera y accesorios para el cabello">
+                            <p>Cepillo de madera para el peinado cotidiano.</p>
+                            <p class="mb-2">Presentación: cepillo con mango de madera.</p>
+                            <p class="small text-body-secondary mb-0">Descripción general de la categoría.</p>
+                        </div>
+                        <div class="modal-footer">
+                            <a class="btn btn-brand" href="contacto.html">Pedir orientación</a>
+                            <button class="btn btn-outline-brand" type="button" data-bs-dismiss="modal">Cerrar</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer class="site-footer mt-auto">
+            <div class="container py-4 d-flex flex-wrap align-items-center justify-content-between gap-3">
+                <a class="brand footer-brand d-inline-flex align-items-center gap-2" href="index.html">
+                    <span class="brand-mark" aria-hidden="true">R</span> Real - Cosmetic
+                </a>
+                <p class="mb-0">Belleza, cuidado y confianza.</p>
+                <a href="contacto.html">Orientación y contacto</a>
+            </div>
+        </footer>
+    </body>
+</html>

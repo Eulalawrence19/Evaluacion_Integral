@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="es">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="description" content="Contacto de Real - Cosmetic, catálogo digital de belleza, cosmética y cuidado personal.">
+        <title>Contacto | Real - Cosmetic</title>
+        <link rel="icon" href="img/favicon.png" type="image/png">
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Montserrat:wght@500;600;700;800&amp;display=swap" rel="stylesheet">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css" rel="stylesheet">
+        <link href="estilos.css" rel="stylesheet">
+        <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+        <script defer src="scripts.js"></script>
+    </head>
+
+    <body class="min-vh-100 d-flex flex-column">
+        <a class="visually-hidden-focusable skip-link" href="#contenido">Saltar al contenido</a>
+
+        <header class="site-header">
+            <nav class="navbar navbar-expand-lg py-3" aria-label="Navegación principal">
+                <div class="container">
+                    <a class="navbar-brand brand d-flex align-items-center gap-2" href="index.html">
+                        <span class="brand-mark" aria-hidden="true">R</span>
+                        <span>
+                            Real <span class="brand-dash">-</span> Cosmetic
+                        </span>
+                    </a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Mostrar u ocultar el menú">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="menuPrincipal">
+                        <ul class="navbar-nav ms-auto gap-lg-3 align-items-lg-center">
+                            <li class="nav-item">
+                                <a class="nav-link" href="index.html">Inicio</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="nosotros.html">Nosotros</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="tienda.html">Catálogo</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link active" href="contacto.html" aria-current="page">Contacto</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="blog.html">Blog</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="noticias.html">Noticias</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        </header>
+
+        <main id="contenido" tabindex="-1">
+            <div class="page-intro">
+                <div class="container">
+                    <h1>Contacto</h1>
+                    <p class="lead mb-0">Prepara una consulta sobre las categorías o las fichas del catálogo.</p>
+                </div>
+            </div>
+
+            <div class="container section-space">
+                <div class="row g-4">
+                    <div class="col-lg-7">
+                        <section class="content-panel" aria-labelledby="consultaTitulo">
+                            <div class="d-flex flex-wrap gap-2 align-items-start justify-content-between mb-3">
+                                <h2 class="h3 mb-0" id="consultaTitulo">Formulario de consulta</h2>
+                                <a tabindex="0" role="button" class="btn btn-outline-brand btn-sm" data-bs-toggle="popover" data-bs-trigger="focus" data-bs-title="Qué incluir" data-bs-content="Indica la categoría y menciona qué quieres saber sobre el producto. Usa datos de ejemplo en esta demostración.">
+                                    <i class="bi bi-question-circle" aria-hidden="true"></i> Ayuda
+                                </a>
+                            </div>
+                            <p id="consultaAviso">Formulario demostrativo. Introduce datos de ejemplo.</p>
+                            <form id="formConsulta" class="needs-validation" autocomplete="off" novalidate aria-describedby="consultaAviso">
+                                <div class="row g-3">
+                                    <div class="col-md-6">
+                                        <label class="form-label fw-semibold" for="nombre">Nombre</label>
+                                        <input class="form-control" id="nombre" required maxlength="80" pattern=".*\S.*" aria-describedby="nombreError">
+                                        <div class="invalid-feedback" id="nombreError">Escribe un nombre.</div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label class="form-label fw-semibold" for="correo">Correo electrónico</label>
+                                        <input class="form-control" type="email" id="correo" required maxlength="120" aria-describedby="correoError">
+                                        <div class="invalid-feedback" id="correoError">Escribe un correo con formato válido.</div>
+                                    </div>
+                                    <div class="col-12">
+                                        <label class="form-label fw-semibold" for="tema">Categoría</label>
+                                        <select class="form-select" id="tema" required aria-describedby="temaError">
+                                            <option value="" selected>Selecciona una categoría</option>
+                                            <option>Higiene capilar</option>
+                                            <option>Tratamiento capilar</option>
+                                            <option>Coloración</option>
+                                            <option>Estilismo</option>
+                                            <option>Cosmética</option>
+                                            <option>Accesorios</option>
+                                            <option>Consulta general</option>
+                                        </select>
+                                        <div class="invalid-feedback" id="temaError">Selecciona una categoría.</div>
+                                    </div>
+                                    <div class="col-12">
+                                        <label class="form-label fw-semibold" for="mensaje">Consulta</label>
+                                        <textarea class="form-control" id="mensaje" rows="5" required maxlength="800" aria-describedby="mensajeError"></textarea>
+                                        <div class="invalid-feedback" id="mensajeError">Escribe tu consulta.</div>
+                                    </div>
+                                    <div class="col-12 d-flex flex-wrap gap-2 mt-4">
+                                        <button type="submit" class="btn btn-brand" id="simularEnvio" disabled>
+                                            <i class="bi bi-send" aria-hidden="true"></i> Revisar consulta
+                                        </button>
+                                        <button type="reset" class="btn btn-outline-brand">Limpiar</button>
+                                    </div>
+                                </div>
+                            </form>
+                            <p id="consultaNoDisponible" class="small mt-3 mb-0">La simulación requiere JavaScript.</p>
+                            <p id="confirmacionLocal" class="alert alert-success mt-3 mb-0" role="status" tabindex="-1" hidden>Gracias por tu preferencia. Agradecemos que cuentes con Real - Cosmetic para orientar tu rutina de belleza. Esta demostración no envía ni guarda tus datos.</p>
+                        </section>
+                    </div>
+                    <aside class="col-lg-5">
+                        <section class="content-panel" aria-labelledby="atencionTitulo">
+                            <h2 id="atencionTitulo" class="h3">Datos de atención</h2>
+                            <p>Referencia comercial en China: Guangzhou Beauty Exchange Center, mercado mayorista de cosméticos. Estos datos corresponden al mercado.</p>
+                            <dl>
+                                <dt>
+                                    <i class="bi bi-geo-alt" aria-hidden="true"></i> Dirección
+                                </dt>
+                                <dd>121 Guangyuan West Road, distrito de Yuexiu, Guangzhou, China</dd>
+                                <dt>
+                                    <i class="bi bi-telephone" aria-hidden="true"></i> Teléfono
+                                </dt>
+                                <dd>
+                                    <a href="tel:+862086258952">+86 20 8625 8952</a>
+                                </dd>
+                            </dl>
+                            <h3 class="h5">
+                                <i class="bi bi-clock" aria-hidden="true"></i> Horarios de atención
+                            </h3>
+                            <div class="table-responsive">
+                                <table class="table table-striped align-middle mb-3">
+                                    <caption class="caption-top">Horarios referenciales</caption>
+                                    <thead>
+                                        <tr>
+                                            <th scope="col">Días</th>
+                                            <th scope="col">Horario</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <th scope="row">Lunes a viernes</th>
+                                            <td>9:00 a. m. – 7:00 p. m.</td>
+                                        </tr>
+                                        <tr>
+                                            <th scope="row">Sábado</th>
+                                            <td>9:00 a. m. – 6:00 p. m.</td>
+                                        </tr>
+                                        <tr>
+                                            <th scope="row">Domingo</th>
+                                            <td>10:00 a. m. – 2:00 p. m.</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                            <img src="img/accesorios.webp" alt="" width="600" height="600" class="img-fluid rounded contact-image">
+                        </section>
+                    </aside>
+                </div>
+            </div>
+            <div class="modal fade" id="confirmacion" tabindex="-1" aria-labelledby="confirmacionTitulo" aria-hidden="true">
+                <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h2 class="modal-title h5" id="confirmacionTitulo">Gracias por tu preferencia</h2>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                        </div>
+                        <div class="modal-body">
+                            <p class="mb-0">Agradecemos que cuentes con Real - Cosmetic para orientar tu rutina de belleza. Esta demostración no envía ni guarda tus datos.</p>
+                        </div>
+                        <div class="modal-footer">
+                            <button class="btn btn-outline-brand" type="button" data-bs-dismiss="modal">Cerrar</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer class="site-footer mt-auto">
+            <div class="container py-4 d-flex flex-wrap align-items-center justify-content-between gap-3">
+                <a class="brand footer-brand d-inline-flex align-items-center gap-2" href="index.html">
+                    <span class="brand-mark" aria-hidden="true">R</span> Real - Cosmetic
+                </a>
+                <p class="mb-0">Belleza, cuidado y confianza.</p>
+                <a href="contacto.html">Orientación y contacto</a>
+            </div>
+        </footer>
+    </body>
+</html>

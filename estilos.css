@@ -1,0 +1,404 @@
+:root {
+  --bs-body-font-family: Inter, system-ui, sans-serif;
+  --bs-body-color: rgb(37, 37, 37);
+  --bs-body-bg: rgb(245, 243, 236);
+  --bs-link-color: rgb(36, 76, 67);
+  --bs-link-hover-color: rgb(21, 55, 46);
+  --bs-border-color: rgb(216, 224, 216);
+}
+
+h1, h2, h3, .brand {
+  color: rgb(36, 76, 67);
+  font-family: Montserrat, system-ui, sans-serif;
+  font-weight: 700;
+}
+
+h1 {
+  font-size: 2.3rem;
+  font-weight: 800;
+  letter-spacing: -.055em;
+  line-height: 1.04;
+}
+
+h2 { letter-spacing: -.035em; }
+
+:focus-visible {
+  outline: 3px solid rgb(54, 116, 98);
+  outline-offset: 3px;
+}
+
+.skip-link {
+  background: rgb(255, 255, 255);
+  color: rgb(36, 76, 67);
+  left: 1rem;
+  padding: .75rem 1rem;
+  position: fixed;
+  top: .5rem;
+  z-index: 1100;
+}
+
+.site-header {
+  background: rgb(255, 255, 255);
+  border-bottom: 1px solid rgb(216, 224, 216);
+}
+
+.brand {
+  font-size: .95rem;
+  letter-spacing: -.045em;
+  text-decoration: none;
+}
+
+.brand-mark {
+  background: rgb(36, 76, 67);
+  border-radius: .35rem;
+  color: rgb(255, 255, 255);
+  display: inline-grid;
+  height: 2.25rem;
+  letter-spacing: normal;
+  place-items: center;
+  width: 2.25rem;
+}
+
+.brand-dash { color: rgb(85, 117, 106); }
+
+.navbar .nav-link {
+  color: rgb(78, 96, 89);
+  font-size: .925rem;
+  font-weight: 600;
+  padding-block: .6rem;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active { color: rgb(36, 76, 67); }
+
+.navbar .nav-link.active {
+  text-decoration: underline;
+  text-decoration-color: rgb(134, 166, 150);
+  text-decoration-thickness: 2px;
+  text-underline-offset: .42rem;
+}
+
+.btn {
+  --bs-btn-font-weight: 600;
+  --bs-btn-border-radius: .4rem;
+  --bs-btn-padding-y: .62rem;
+  --bs-btn-padding-x: 1rem;
+}
+
+.btn-sm {
+  --bs-btn-padding-y: .45rem;
+  --bs-btn-padding-x: .75rem;
+}
+
+.btn-brand {
+  --bs-btn-color: rgb(255, 255, 255);
+  --bs-btn-bg: rgb(36, 76, 67);
+  --bs-btn-border-color: rgb(36, 76, 67);
+  --bs-btn-hover-color: rgb(255, 255, 255);
+  --bs-btn-hover-bg: rgb(22, 59, 50);
+  --bs-btn-hover-border-color: rgb(22, 59, 50);
+  --bs-btn-focus-shadow-rgb: 36, 76, 67;
+  --bs-btn-active-color: rgb(255, 255, 255);
+  --bs-btn-active-bg: rgb(22, 59, 50);
+  --bs-btn-active-border-color: rgb(22, 59, 50);
+}
+
+.btn-outline-brand {
+  --bs-btn-color: rgb(36, 76, 67);
+  --bs-btn-border-color: rgb(36, 76, 67);
+  --bs-btn-hover-color: rgb(255, 255, 255);
+  --bs-btn-hover-bg: rgb(36, 76, 67);
+  --bs-btn-hover-border-color: rgb(36, 76, 67);
+  --bs-btn-focus-shadow-rgb: 36, 76, 67;
+  --bs-btn-active-color: rgb(255, 255, 255);
+  --bs-btn-active-bg: rgb(36, 76, 67);
+  --bs-btn-active-border-color: rgb(36, 76, 67);
+}
+
+.text-link {
+  color: rgb(36, 76, 67);
+  font-weight: 600;
+  text-decoration-thickness: 1px;
+  text-underline-offset: .24em;
+}
+
+.hero { padding-top: 1rem; }
+
+.hero-shell {
+  background: rgb(36, 76, 67);
+  border-radius: .85rem;
+  color: rgb(255, 255, 255);
+  overflow: hidden;
+}
+
+.hero-copy {
+  align-self: center;
+  padding: 1.75rem;
+}
+
+.hero h1 { color: inherit; }
+
+.hero-copy p {
+  color: rgb(229, 238, 233);
+  font-size: 1rem;
+  margin-block: 1.2rem 1.55rem;
+  max-width: 28ch;
+}
+
+.hero .btn-brand {
+  --bs-btn-color: rgb(36, 76, 67);
+  --bs-btn-bg: rgb(224, 235, 227);
+  --bs-btn-border-color: rgb(224, 235, 227);
+  --bs-btn-hover-color: rgb(36, 76, 67);
+  --bs-btn-hover-bg: rgb(255, 255, 255);
+  --bs-btn-hover-border-color: rgb(255, 255, 255);
+}
+
+.hero a:focus-visible,
+.hero button:focus-visible,
+.site-footer a:focus-visible { outline-color: rgb(224, 235, 227); }
+
+.hero-carousel, .hero-carousel .carousel-inner, .hero-carousel .carousel-item {
+  height: 100%;
+}
+
+.hero-carousel img {
+  aspect-ratio: 3 / 2;
+  display: block;
+  height: 100%;
+  object-fit: cover;
+  width: 100%;
+}
+
+.hero-carousel .carousel-control-prev,
+.hero-carousel .carousel-control-next {
+  opacity: .95;
+  width: 16%;
+}
+
+.hero-carousel .carousel-control-prev-icon,
+.hero-carousel .carousel-control-next-icon {
+  background-color: rgb(36, 76, 67);
+  background-size: 52%;
+  border-radius: 50%;
+  height: 2.25rem;
+  width: 2.25rem;
+}
+
+.carousel-indicators {
+  background: rgb(36, 76, 67);
+  border-radius: 2rem;
+  left: 50%;
+  margin: 0 0 .7rem;
+  padding: 0 .55rem;
+  right: auto;
+  transform: translateX(-50%);
+}
+
+.carousel-indicators [data-bs-target] { width: 1.25rem; }
+
+.section-space { padding-block: 2rem; }
+
+.page-intro {
+  background: rgb(230, 237, 230);
+  border-bottom: 1px solid rgb(216, 224, 216);
+  padding-block: 2rem;
+}
+
+.page-intro .lead {
+  color: rgb(78, 96, 89);
+  max-width: 56ch;
+  margin-top: .8rem;
+}
+
+.image-card, .blog-card, .content-panel, .side-nav {
+  background: rgb(255, 255, 255);
+  border: 1px solid rgb(216, 224, 216);
+  border-radius: .7rem;
+}
+
+.image-card, .blog-card { overflow: hidden; }
+
+.image-card .card-img-top {
+  aspect-ratio: 4 / 3;
+  display: block;
+  object-fit: cover;
+  width: 100%;
+}
+
+.card h3 i { margin-right: .3rem; }
+
+.image-card:focus-within { box-shadow: 0 0 0 3px rgb(134, 166, 150); }
+
+.feature-band {
+  background: rgb(224, 235, 227);
+  border-radius: .75rem;
+}
+
+.content-panel { padding: 1.2rem; }
+
+.side-nav {
+  top: 1rem;
+  padding: .6rem;
+}
+
+.side-nav .nav-link {
+  border-radius: .4rem;
+  color: rgb(36, 76, 67);
+  font-weight: 600;
+}
+
+.side-nav .nav-link.active {
+  background: rgb(36, 76, 67);
+  color: rgb(255, 255, 255);
+}
+
+.side-nav .nav-link:not(.active):hover { background: rgb(230, 237, 230); }
+
+.about-scroll {
+  max-height: 75vh;
+  min-height: 15rem;
+  overflow-y: auto;
+  padding: .3rem .55rem .35rem .3rem;
+}
+
+.about-thumb {
+  aspect-ratio: 1;
+  object-fit: cover;
+  width: 4rem;
+}
+
+.about-wide, .contact-image {
+  aspect-ratio: 2 / 1;
+  object-fit: cover;
+  width: 100%;
+}
+
+.catalog-tabs {
+  --bs-nav-link-color: rgb(36, 76, 67);
+  --bs-nav-pills-link-active-bg: rgb(36, 76, 67);
+  --bs-nav-pills-link-active-color: rgb(255, 255, 255);
+}
+
+.catalog-tabs .nav-link { font-weight: 600; }
+.catalog-tabs .nav-link:not(.active) { background: rgb(230, 237, 230); }
+
+.category {
+  color: rgb(78, 96, 89);
+  font-size: .875rem;
+  font-weight: 700;
+}
+
+.ficha-img {
+  aspect-ratio: 2 / 1;
+  object-fit: cover;
+}
+
+.form-control, .form-select, .modal-content, .accordion {
+  --bs-body-bg: rgb(255, 255, 255);
+}
+
+.form-control:focus, .form-select:focus {
+  border-color: rgb(134, 166, 150);
+  box-shadow: 0 0 0 .2rem rgba(134, 166, 150, 0.333333333333);
+}
+
+.blog-image {
+  display: block;
+  object-fit: cover;
+  width: 100%;
+}
+
+.accordion {
+  --bs-accordion-active-bg: rgb(230, 237, 230);
+  --bs-accordion-active-color: rgb(36, 76, 67);
+  --bs-accordion-btn-focus-box-shadow: 0 0 0 .2rem rgba(134, 166, 150, 0.333333333333);
+}
+
+.site-footer {
+  background: rgb(36, 76, 67);
+  color: rgb(255, 255, 255);
+  font-size: .925rem;
+}
+
+.site-footer a { color: inherit; }
+.footer-brand .brand-mark { background: rgb(230, 237, 230); color: rgb(36, 76, 67); }
+
+@media (min-height: 50.667rem) {
+  .about-scroll { max-height: 38rem; }
+}
+
+@media (min-width: 576px) {
+  .hero { padding-top: 1.25rem; }
+  .hero-copy { padding: 2rem; }
+  .content-panel { padding: 1.4rem; }
+  .about-thumb { width: 4.5rem; }
+}
+
+@media (max-width: 767.98px) {
+  .blog-image { aspect-ratio: 16 / 9; height: auto; }
+}
+
+@media (min-width: 768px) {
+  h1 { font-size: 2.5rem; }
+  .brand { font-size: 1.24rem; }
+  .hero { padding-top: 1.5rem; }
+  .hero-copy { padding: 2.5rem; }
+  .section-space, .page-intro {
+    padding-top: 2.5rem;
+    padding-bottom: 2.5rem;
+  }
+  .content-panel { padding: 1.5rem; }
+  .about-thumb { width: 5.75rem; }
+  .blog-image { height: 100%; }
+}
+
+@media (min-width: 992px) {
+  h1 { font-size: 3.1rem; }
+  .hero { padding-top: 1.85rem; }
+  .hero-copy { padding: 3.1rem; }
+  .hero-copy p { font-size: 1.05rem; }
+  .section-space, .page-intro {
+    padding-top: 3.1rem;
+    padding-bottom: 3.1rem;
+  }
+  .content-panel { padding: 1.85rem; }
+  .about-thumb { width: 6rem; }
+  .hero-carousel .carousel-inner {
+    height: 35vw;
+    min-height: 26rem;
+    max-height: 34rem;
+  }
+  .hero-carousel img {
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+  }
+}
+
+@media (min-width: 1200px) {
+  h1 { font-size: 3.75rem; }
+  .hero { padding-top: 2.25rem; }
+  .hero-copy { padding: 3.75rem; }
+  .hero-copy p { font-size: 1.15rem; }
+  .section-space, .page-intro {
+    padding-top: 3.75rem;
+    padding-bottom: 3.75rem;
+  }
+  .content-panel { padding: 2rem; }
+}
+
+@media (min-width: 1280px) {
+  h1 { font-size: 4rem; }
+  .section-space, .page-intro {
+    padding-top: 4rem;
+    padding-bottom: 4rem;
+  }
+}
+
+@media (min-width: 1360px) {
+  .hero { padding-top: 2.5rem; }
+  .hero-copy { padding: 4.25rem; }
+}

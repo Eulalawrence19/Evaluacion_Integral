@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="es">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="description" content="Nosotros de Real - Cosmetic, catálogo digital de belleza, cosmética y cuidado personal.">
+        <title>Nosotros | Real - Cosmetic</title>
+        <link rel="icon" href="img/favicon.png" type="image/png">
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Montserrat:wght@500;600;700;800&amp;display=swap" rel="stylesheet">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css" rel="stylesheet">
+        <link href="estilos.css" rel="stylesheet">
+        <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    </head>
+
+    <body class="min-vh-100 d-flex flex-column">
+        <a class="visually-hidden-focusable skip-link" href="#contenido">Saltar al contenido</a>
+
+        <header class="site-header">
+            <nav class="navbar navbar-expand-lg py-3" aria-label="Navegación principal">
+                <div class="container">
+                    <a class="navbar-brand brand d-flex align-items-center gap-2" href="index.html">
+                        <span class="brand-mark" aria-hidden="true">R</span>
+                        <span>
+                            Real <span class="brand-dash">-</span> Cosmetic
+                        </span>
+                    </a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Mostrar u ocultar el menú">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="menuPrincipal">
+                        <ul class="navbar-nav ms-auto gap-lg-3 align-items-lg-center">
+                            <li class="nav-item">
+                                <a class="nav-link" href="index.html">Inicio</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link active" href="nosotros.html" aria-current="page">Nosotros</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="tienda.html">Catálogo</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="contacto.html">Contacto</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="blog.html">Blog</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="noticias.html">Noticias</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        </header>
+
+        <main id="contenido" tabindex="-1">
+            <div class="page-intro">
+                <div class="container">
+                    <h1>Sobre Real - Cosmetic</h1>
+                    <p class="lead mb-0">Un catálogo de belleza, cosmética y cuidado personal que reúne información para explorar y comparar productos.</p>
+                </div>
+            </div>
+
+            <div class="container section-space">
+                <div class="row g-4 g-lg-5">
+                    <aside class="col-md-4 col-lg-3">
+                        <nav id="sobreNav" class="nav flex-column side-nav sticky-top" aria-label="Secciones de Nosotros">
+                            <a href="#propuesta" class="nav-link">
+                                <i class="bi bi-flower1" aria-hidden="true"></i> Nuestra propuesta
+                            </a>
+                            <a href="#seleccion" class="nav-link">
+                                <i class="bi bi-grid" aria-hidden="true"></i> Qué encontrarás
+                            </a>
+                            <a href="#orientacion" class="nav-link">
+                                <i class="bi bi-chat-dots" aria-hidden="true"></i> Orientación
+                            </a>
+                        </nav>
+                    </aside>
+                    <div class="col-md-8 col-lg-9">
+                        <div class="about-scroll" data-bs-spy="scroll" data-bs-target="#sobreNav" data-bs-root-margin="0px 0px -35%" tabindex="0" role="region" aria-label="Información sobre Real Cosmetic">
+                            <section id="propuesta" class="content-panel mb-4">
+                                <h2 class="h3 mb-3">Nuestra propuesta</h2>
+                                <div class="clearfix">
+                                    <img src="img/cosmetica.webp" alt="" width="600" height="600" class="img-fluid about-thumb float-start rounded-circle me-3 mb-2">
+                                    <p>Real - Cosmetic organiza productos de belleza y cuidado personal por tipo de uso. Puedes recorrer las categorías, abrir una ficha para conocer su presentación y consultar las guías si estás pensando en ajustar tu rutina.</p>
+                                </div>
+                                <p class="mb-0">Las fichas te ayudan a comparar formatos e identificar el tipo de producto que buscas.</p>
+                            </section>
+                            <section id="seleccion" class="content-panel mb-4">
+                                <h2 class="h3 mb-3">Qué encontrarás</h2>
+                                <p>Las categorías capilares cubren higiene, tratamiento y coloración. También puedes explorar productos de estilismo, cosmética y accesorios.</p>
+                                <button class="btn btn-outline-brand" type="button" data-bs-toggle="collapse" data-bs-target="#comoExplorar" aria-expanded="false" aria-controls="comoExplorar">Cómo explorar las fichas</button>
+                                <div class="collapse" id="comoExplorar">
+                                    <p class="pt-3 mb-0">
+                                        Abre el Catálogo, elige una pestaña y selecciona <strong>Ver ficha</strong>. Allí encontrarás una descripción breve y la presentación del producto.
+                                    </p>
+                                </div>
+                            </section>
+                            <section id="orientacion" class="content-panel">
+                                <h2 class="h3 mb-3">Orientación</h2>
+                                <p>Si buscas un tipo de producto en particular, parte de la categoría que mejor describa el uso que le quieres dar. En el blog encontrarás pautas para comparar opciones.</p>
+                                <button class="btn btn-outline-brand" type="button" data-bs-toggle="collapse" data-bs-target="#prepararConsulta" aria-expanded="false" aria-controls="prepararConsulta">Cómo preparar una consulta</button>
+                                <div class="collapse" id="prepararConsulta">
+                                    <p class="pt-3 mb-0">Menciona el tipo de producto y qué quieres saber, como su presentación o en qué paso de tu rutina se usa.</p>
+                                </div>
+                                <div class="mt-4">
+                                    <img src="img/portada-marcas.webp" alt="Selección de envases de cuidado capilar" width="1200" height="800" class="img-fluid rounded about-wide">
+                                </div>
+                            </section>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer class="site-footer mt-auto">
+            <div class="container py-4 d-flex flex-wrap align-items-center justify-content-between gap-3">
+                <a class="brand footer-brand d-inline-flex align-items-center gap-2" href="index.html">
+                    <span class="brand-mark" aria-hidden="true">R</span> Real - Cosmetic
+                </a>
+                <p class="mb-0">Belleza, cuidado y confianza.</p>
+                <a href="contacto.html">Orientación y contacto</a>
+            </div>
+        </footer>
+    </body>
+</html>
